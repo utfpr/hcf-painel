@@ -40,7 +40,7 @@ const SERVICOS_RESOURCES = [
     'SpeciesLink'
 ]
 
-const ECOLOGIA_RESOURCES = [
+const AMBIENTE_RESOURCES = [
     'Solo',
     'Relevo',
     'Vegetacao',
@@ -260,14 +260,14 @@ class MainLayout extends Component {
                                     )
                                 : null}
                         </SubMenu>
-                        {ECOLOGIA_RESOURCES.some(resource => this.props.auth.canAny(['read'], resource))
+                        {AMBIENTE_RESOURCES.some(resource => this.props.auth.canAny(['read'], resource))
                             ? (
                                     <SubMenu
-                                        key="ecologiaSubmenu"
+                                        key="ambienteSubmenu"
                                         title={(
                                             <span>
                                                 <EnvironmentOutlined />
-                                                <span>{this.props.t('mainLayout:ecologia')}</span>
+                                                <span>{this.props.t('mainLayout:ambiente')}</span>
                                             </span>
                                         )}
                                     >
@@ -531,14 +531,14 @@ class MainLayout extends Component {
                                         <Menu.Item key="rfidVinculacao">
                                             <Link to="/rfid-vinculacao">{this.props.t('rfid:menu.link')}</Link>
                                         </Menu.Item>
-                                        <Menu.Item key="rfidImpressao">
-                                            <Link to="/rfid-impressao">{this.props.t('rfid:menu.print')}</Link>
-                                        </Menu.Item>
                                         <Menu.Item key="rfidInventario">
                                             <Link to="/rfid-inventario">{this.props.t('rfid:menu.inventory')}</Link>
                                         </Menu.Item>
                                         <Menu.Item key="rfidListasConferencia">
                                             <Link to="/rfid-listas-conferencia">{this.props.t('rfid:menu.conferenceLists')}</Link>
+                                        </Menu.Item>
+                                        <Menu.Item key="rfidImpressao">
+                                            <Link to="/rfid-impressao">{this.props.t('rfid:menu.print')}</Link>
                                         </Menu.Item>
                                     </SubMenu>
                                 )

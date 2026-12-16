@@ -127,6 +127,8 @@
     "sendError": "No se pudo confirmar el envío del lote. Verifique la impresora antes de reintentar.",
     "noPending": "No hay fotos pendientes con estos filtros.",
     "validationError": "No se pudo confirmar el vínculo.",
+    "epithet": "Epíteto",
+    "searchEpithet": "Seleccionar epíteto...",
     "scientificName": "Nombre científico",
     "collector": "Colector",
     "detail": "Detalles",
@@ -156,6 +158,16 @@
     "completed": "Completado",
     "failed": "Fallo",
     "totalRecords": "{{start}}-{{end}} de {{total}} registros"
+  },
+  "unlink": {
+    "title": "Editar vínculo RFID",
+    "save": "Guardar",
+    "action": "Desvincular etiqueta",
+    "description": "Desvincule la etiqueta para liberar el ejemplar para un nuevo vínculo.",
+    "pending": "Desvinculación pendiente. Haga clic en Guardar para confirmar.",
+    "effects": "Se conservarán el ejemplar y la foto. El vínculo se eliminará de las listas de verificación. No se borrará la grabación de la etiqueta física.",
+    "success": "Etiqueta desvinculada correctamente.",
+    "failure": "No se pudo desvincular la etiqueta. Inténtelo de nuevo."
   },
   "inventory": {
     "title": "Lectura continua RFID",
